@@ -1,0 +1,212 @@
+[
+  {
+    "id": "doc-01",
+    "filename": "rechnung_mustercloud_0041.txt",
+    "text": "Absender: MusterCloud GmbH\nRechnung\nRechnungsnummer: RE-2026-0041\nRechnungsdatum: 01.03.2026\nZahlbar bis: 15.03.2026\nGesamtbetrag: 1.450,00 EUR\nKontakt: billing@mustercloud.example\nTelefon: +49 30 0000 1234\nIBAN: DE89 3704 0044 0532 0130 00\nMit freundlichen Grüßen, MusterCloud GmbH",
+    "expected": {
+      "document_type": "invoice",
+      "language": "de",
+      "reference_id": "RE-2026-0041",
+      "sender": "MusterCloud GmbH",
+      "issue_date": "2026-03-01",
+      "due_date": "2026-03-15",
+      "total_amount": 1450.0,
+      "currency": "EUR"
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 1,
+      "phone": 1,
+      "iban": 1
+    }
+  },
+  {
+    "id": "doc-02",
+    "filename": "invoice_northwind_1082.txt",
+    "text": "From: Northwind Consulting Ltd\nInvoice No.: INV-2026-1082\nIssue Date: 2026-04-02\nDue Date: 2026-04-16\nTotal Due: $2,750.50\nBilling contact: accounts@northwind.example\nPhone: +1 555 010 2030\nBank IBAN: GB29 NWBK 6016 1331 9268 19\nBest regards, Finance Team",
+    "expected": {
+      "document_type": "invoice",
+      "language": "en",
+      "reference_id": "INV-2026-1082",
+      "sender": "Northwind Consulting Ltd",
+      "issue_date": "2026-04-02",
+      "due_date": "2026-04-16",
+      "total_amount": 2750.5,
+      "currency": "USD"
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 1,
+      "phone": 1,
+      "iban": 1
+    }
+  },
+  {
+    "id": "doc-03",
+    "filename": "mitteilung_stadtwerke_3310.txt",
+    "text": "Absender: Stadtwerke Beispiel AG\nMitteilung zur geplanten Wartung\nAktenzeichen: AZ-2026-3310\nDatum: 10.05.2026\nFrist: 31.05.2026\nSehr geehrte Damen und Herren, bitte melden Sie Rückfragen an service@stadtwerke.example oder telefonisch unter 030 / 0000 5678.",
+    "expected": {
+      "document_type": "notice",
+      "language": "de",
+      "reference_id": "AZ-2026-3310",
+      "sender": "Stadtwerke Beispiel AG",
+      "issue_date": "2026-05-10",
+      "due_date": "2026-05-31",
+      "total_amount": null,
+      "currency": null
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 1,
+      "phone": 1,
+      "iban": 0
+    }
+  },
+  {
+    "id": "doc-04",
+    "filename": "notice_harbor_019.txt",
+    "text": "From: Harbor Data Systems\nScheduled Maintenance Notice\nReference: NTF-2026-019\nDate: 2026-06-01\nDear customer, our archival service will undergo routine maintenance on Sunday.",
+    "expected": {
+      "document_type": "notice",
+      "language": "en",
+      "reference_id": "NTF-2026-019",
+      "sender": "Harbor Data Systems",
+      "issue_date": "2026-06-01",
+      "due_date": null,
+      "total_amount": null,
+      "currency": null
+    },
+    "has_pii": false,
+    "expected_pii": {
+      "email": 0,
+      "phone": 0,
+      "iban": 0
+    }
+  },
+  {
+    "id": "doc-05",
+    "filename": "antrag_alpenlogistik_0507.txt",
+    "text": "Absender: AlpenLogistik KG\nAntrag auf Zugangserweiterung\nAntragsnummer: ANT-2026-0507\nDatum: 04.07.2026\nFrist: 18.07.2026\nBei Rückfragen erreichen Sie uns unter ops@alpenlogistik.example oder +43 1 5550 1234.\nMit freundlichen Grüßen",
+    "expected": {
+      "document_type": "request",
+      "language": "de",
+      "reference_id": "ANT-2026-0507",
+      "sender": "AlpenLogistik KG",
+      "issue_date": "2026-07-04",
+      "due_date": "2026-07-18",
+      "total_amount": null,
+      "currency": null
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 1,
+      "phone": 1,
+      "iban": 0
+    }
+  },
+  {
+    "id": "doc-06",
+    "filename": "request_brightdesk_8841.txt",
+    "text": "From: BrightDesk Support\nSupport Ticket Request\nTicket ID: TCK-2026-8841\nDate: 2026-08-12\nDeadline: 2026-08-19\nDear team, please enable SSO export and reply to admin@brightdesk.example.\nRegards, IT Operations",
+    "expected": {
+      "document_type": "request",
+      "language": "en",
+      "reference_id": "TCK-2026-8841",
+      "sender": "BrightDesk Support",
+      "issue_date": "2026-08-12",
+      "due_date": "2026-08-19",
+      "total_amount": null,
+      "currency": null
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 1,
+      "phone": 0,
+      "iban": 0
+    }
+  },
+  {
+    "id": "doc-07",
+    "filename": "rechnung_rheintech_0789.txt",
+    "text": "Absender: RheinTech Services GmbH\nRechnung Nr.: RE-2026-0789\nRechnungsdatum: 05.09.2026\nFällig am: 19.09.2026\nRechnungsbetrag: 890,25 €\nRückfragen: 0171-5550199\nBankverbindung IBAN: AT61 1904 3002 3457 3201\nMit freundlichen Grüßen",
+    "expected": {
+      "document_type": "invoice",
+      "language": "de",
+      "reference_id": "RE-2026-0789",
+      "sender": "RheinTech Services GmbH",
+      "issue_date": "2026-09-05",
+      "due_date": "2026-09-19",
+      "total_amount": 890.25,
+      "currency": "EUR"
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 0,
+      "phone": 1,
+      "iban": 1
+    }
+  },
+  {
+    "id": "doc-08",
+    "filename": "invoice_albion_4410.txt",
+    "text": "From: Albion Cloud UK\nInvoice Number: INV-2026-4410\nInvoice Date: 2026-10-01\nDue Date: 2026-10-31\nAmount Due: GBP 1,200.00\nDear partner, please quote the invoice number on your remittance advice.",
+    "expected": {
+      "document_type": "invoice",
+      "language": "en",
+      "reference_id": "INV-2026-4410",
+      "sender": "Albion Cloud UK",
+      "issue_date": "2026-10-01",
+      "due_date": "2026-10-31",
+      "total_amount": 1200.0,
+      "currency": "GBP"
+    },
+    "has_pii": false,
+    "expected_pii": {
+      "email": 0,
+      "phone": 0,
+      "iban": 0
+    }
+  },
+  {
+    "id": "doc-09",
+    "filename": "bescheid_musterstadt_0212.txt",
+    "text": "Absender: Verwaltung Musterstadt\nGebührenbescheid\nAktenzeichen: BES-2026-0212\nAusstellungsdatum: 03.11.2026\nFrist: 17.11.2026\nGebühr: 45,00 EUR\nSehr geehrte Damen und Herren, dieser Bescheid ergeht elektronisch ohne Unterschrift.",
+    "expected": {
+      "document_type": "notice",
+      "language": "de",
+      "reference_id": "BES-2026-0212",
+      "sender": "Verwaltung Musterstadt",
+      "issue_date": "2026-11-03",
+      "due_date": "2026-11-17",
+      "total_amount": 45.0,
+      "currency": "EUR"
+    },
+    "has_pii": false,
+    "expected_pii": {
+      "email": 0,
+      "phone": 0,
+      "iban": 0
+    }
+  },
+  {
+    "id": "doc-10",
+    "filename": "request_examplelabs_6620.txt",
+    "text": "From: Example Labs Inc\nCompliance Review Request\nReference ID: REQ-2026-6620\nDate: 2026-12-01\nDeadline: 2026-12-15\nFee: 320.00 EUR\nContact: privacy@example-labs.example\nPhone: +44 20 7946 0001\nIBAN: DE89 3704 0044 0532 0130 00\nBest regards, Compliance Desk",
+    "expected": {
+      "document_type": "request",
+      "language": "en",
+      "reference_id": "REQ-2026-6620",
+      "sender": "Example Labs Inc",
+      "issue_date": "2026-12-01",
+      "due_date": "2026-12-15",
+      "total_amount": 320.0,
+      "currency": "EUR"
+    },
+    "has_pii": true,
+    "expected_pii": {
+      "email": 1,
+      "phone": 1,
+      "iban": 1
+    }
+  }
+]
